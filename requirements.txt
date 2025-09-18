@@ -1,0 +1,16 @@
+# Image Comparison Tool Dependencies
+# Core computer vision and image processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Data manipulation and analysis
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Optional: For advanced plotting and visualization
+matplotlib>=3.7.0
+
+# Development and testing (optional)
+pytest>=7.0.0
+pytest-cov>=4.0.0
